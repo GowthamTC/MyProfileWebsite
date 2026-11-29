@@ -3,6 +3,7 @@
   --surface: #ffffff;
   --text: #18202a;
   --muted: #556070;
+  --muted-2: #69c378;
   --accent: #1d4ed8;
   --border: #e2e8f0;
 }
@@ -60,7 +61,7 @@ h1 {
 
 .nav a {
   text-decoration: none;
-  color: var(--text);
+  color: var(--muted-2);
   font-weight: 500;
   font-size: 0.95rem;
 }
